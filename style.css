@@ -1,0 +1,153 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: 'inter', sans-serif;
+}
+
+
+/* PAGE LAYOUT  (from here)*/
+body {
+    margin: 0;
+    padding: 35px 8%;
+    line-height: 1.8;
+}
+
+/* MAIN HEADING */
+h1 {
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+/* SECTION HEADINGS */
+h2 {
+    font-size: 25px;
+    margin-top: 45px;
+    color: #75b5ff;
+}
+
+/* PARAGRAPHS */
+p {
+    color: #c2c9d4;
+    font-size: 16px;
+    max-width: 650px;
+}
+
+/* LINKS */
+a {
+    color: #75b5ff;
+    text-decoration: none;
+    margin-right: 12px;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: white;
+}
+
+/* IMAGES */
+img {
+    border-radius: 12px;
+    border: 1px solid #26364e;
+    max-width: 100%;
+    height: auto;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* DIVIDERS */
+hr {
+    border: none;
+    height: 1px;
+    background: #26364e;
+    margin: 35px 0;
+}
+
+video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+}
+
+body {
+    background:
+        radial-gradient(
+            ellipse at top left,
+            #102b50 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at bottom right,
+            #17213d 0%,
+            transparent 50%
+        ),
+        #080d18;
+
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h4 {
+    color: #60A5FA;
+}
+
+a {
+    color: #A78BFA;
+}
+
+p {
+    color: #A7B5C8;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.9;
+    letter-spacing: 0.3px;
+    max-width: 750px;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #A78BFA;
+    text-shadow: 0 0 12px #A78BFA;
+}
+
+h2 {
+    border-left: 4px solid #A78BFA;
+    padding-left: 12px;
+}
+
+h1 {
+    background: linear-gradient(
+        90deg,
+        #60A5FA,
+        #A78BFA
+    );
+
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/*till here WASN'T made by me (AI)*/
+
+h6 {
+     color: #60A5FA;
+}
