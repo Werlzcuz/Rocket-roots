@@ -179,11 +179,5 @@ h6 {
     opacity: 1;
 }
 
-@starting-style {
-    .popup[open]::details-content {
-        height: 0;
-        opacity: 0;
-    }
-}
 
 
